@@ -179,6 +179,7 @@ To add a new template/resource:
 - [Parakeet](Parakeet)
 - [Pluralis-Node](Pluralis-Node)
 - [PrivateGPT](privategpt-gpu)
+- [Proof Bot](proof-bot)
 - [Qwen3-235B-A22B-FP8](Qwen3-235B-A22B-FP8)
 - [Qwen3-235B-A22B-Instruct-2507](Qwen3-235B-A22B-Instruct-2507)
 - [Qwen3-235B-A22B-Instruct-2507-FP8](Qwen3-235B-A22B-Instruct-2507-FP8)
@@ -339,6 +340,7 @@ Awesome DeFi apps you can deploy on Akash
 ### Business
 
 - [Baserow](baserow)
+- [Chatwoot](Chatwoot)
 - [Odoo](odoo)
 - [Open-Project](Open-Project)
 - [OpenSEO](OpenSEO)
